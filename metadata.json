@@ -1,0 +1,5 @@
+{
+  "name": "Mutual Fund Portfolio Dashboard",
+  "description": "An elegant dashboard to track your mutual fund portfolio performance, including AI-powered return projections for each fund.",
+  "requestFramePermissions": []
+}
